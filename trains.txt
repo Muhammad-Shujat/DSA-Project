@@ -1,0 +1,16 @@
+101,Green Line Express,Lahore,Karachi,08:00,200,0
+102,Awam Express,Lahore,Karachi,22:00,180,0
+103,Karachi Express,Karachi,Lahore,14:00,150,150
+104,Tezgam Express,Lahore,Rawalpindi,09:30,160,0
+105,Shalimar Express,Lahore,Karachi,18:00,200,200
+106,Millat Express,Lahore,Peshawar,07:00,140,140
+107,Khyber Mail,Peshawar,Karachi,20:00,180,180
+108,Rajdhani Express,Karachi,Lahore,06:00,150,150
+109,Chenab Express,Lahore,Sargodha,15:00,120,120
+110,Faisalabad Express,Faisalabad,Lahore,13:00,130,130
+111,Mianwali Express,Lahore,Mianwali,12:00,100,100
+112,Safarnama Express,Lahore,Quetta,16:30,180,180
+113,Karakoram Express,Rawalpindi,Quetta,19:00,150,150
+114,Awami Express,Karachi,Peshawar,21:00,200,200
+115,Lake View Express,Lahore,Multan,11:00,170,170
+116,Islamabad Express,Lahore,Islamabad,10:00,100,0
